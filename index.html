@@ -3,8 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Yatrakit — travel tools</title>
-<meta name="description" content="80+ free travel tools in your browser: bill splitter, Tatkal time, long weekends 2027, visa photo, currency, Schengen, packing list and more. No sign-up, nothing uploaded.">
+<title>Yatrakit — 138 free travel tools for Indian &amp; global travellers</title>
+<meta name="description" content="130+ free travel tools in your browser: trip planner, airline refund rules, bill splitter, Tatkal time, visa photo, Instagram post maker, long weekends 2027 and more. No sign-up, nothing uploaded.">
+<link rel="canonical" href="https://yatrakit.site/">
+<meta name="theme-color" content="#ffd84a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yatrakit">
+<meta property="og:url" content="https://yatrakit.site/">
+<meta property="og:title" content="Yatrakit — 138 free travel tools">
+<meta property="og:description" content="130+ free travel tools in your browser: trip planner, airline refund rules, bill splitter, Tatkal time, visa photo, Instagram post maker, long weekends 2027 and more. No sign-up, nothing uploaded.">
+<meta property="og:image" content="https://yatrakit.site/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@bimalbairagya01">
+<meta name="twitter:title" content="Yatrakit — 138 free travel tools">
+<meta name="twitter:description" content="130+ free travel tools in your browser: trip planner, airline refund rules, bill splitter, Tatkal time, visa photo, Instagram post maker, long weekends 2027 and more. No sign-up, nothing uploaded.">
+<meta name="twitter:image" content="https://yatrakit.site/og.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='12' fill='%23ffd84a' stroke='%23111' stroke-width='5'/%3E%3Ctext x='32' y='46' font-family='Arial Black,Arial' font-weight='900' font-size='38' text-anchor='middle' fill='%23111'%3EY%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -2729,7 +2746,7 @@ function toolPage(t){const c=t.cat,L=inCat(c).filter(x=>x.id!==t.id);
 let CUR=(location.hash||'').slice(1),skipHash=0;
 function go(h){h=String(h||'').replace(/^#/,'');CUR=h;route();try{if((location.hash||'').slice(1)!==h){skipHash=1;location.hash=h;setTimeout(()=>skipHash=0,50)}}catch(_){}}
 function route(){const h=CUR,t=tById(h);$('#side').classList.remove('open');$('#scrim').classList.remove('on');$('#status').hidden=!t;
-  if(t){toolPage(t);document.title=t.name+' — Yatrakit'}else if(h.startsWith('c-')&&CAT[h.slice(2)]){catPage(h.slice(2));document.title=CAT[h.slice(2)][0]+' tools — Yatrakit'}else if(['saved','recent','all'].includes(h)){listPage(h);document.title='Yatrakit'}else if(h==='about')about();else if(h==='advertise')advertise();else if(h==='contact')contactPage();else if(h==='privacy')privacyPage();else if(h==='partners')partnersPage();else if(h==='support')supportPage();else{home();document.title='Yatrakit — travel tools'}
+  if(t){toolPage(t);document.title=t.name+' — Yatrakit'}else if(h.startsWith('c-')&&CAT[h.slice(2)]){catPage(h.slice(2));document.title=CAT[h.slice(2)][0]+' tools — Yatrakit'}else if(['saved','recent','all'].includes(h)){listPage(h);document.title='Yatrakit'}else if(h==='about')about();else if(h==='advertise')advertise();else if(h==='contact')contactPage();else if(h==='privacy')privacyPage();else if(h==='partners')partnersPage();else if(h==='support')supportPage();else{home();document.title='Yatrakit — 138 free travel tools for Indian & global travellers'}
   drawNav();window.scrollTo(0,0)}
 window.addEventListener('hashchange',()=>{if(skipHash){skipHash=0;return}const h=(location.hash||'').slice(1);if(h!==CUR){CUR=h;route()}});
 document.addEventListener('click',e=>{if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey)return;const a=e.target.closest('a[href^="#"]');if(!a||a.hasAttribute('download')||e.target.closest('[data-fav]'))return;e.preventDefault();$('#pal').classList.remove('on');go(a.getAttribute('href'))});
